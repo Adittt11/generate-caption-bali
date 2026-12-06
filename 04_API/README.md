@@ -38,7 +38,7 @@ Server memuat checkpoint saat mulai. Tunggu sampai terminal menampilkan `Applica
 1. Buat request **GET** ke `http://127.0.0.1:8000/health` dan klik **Send**. Server yang siap mengembalikan **200 OK** dan `"status": "ok"`.
 2. Buat request **POST** ke `http://127.0.0.1:8000/caption`.
 3. Di **Body → form-data**, isi **Key** dengan `image` dan pilih tipe **File**.
-4. Pilih file gambar, misalnya `dataset/images/tari_bali/0059.jpg`. Batas ukuran file adalah 10 MB.
+4. Pilih file gambar dari komputermu. Batas ukuran file adalah 10 MB.
 5. Klik **Send**. Biarkan Postman mengisi header `Content-Type` secara otomatis.
 
 Contoh respons **200 OK** untuk gambar `0059.jpg` dengan CNN-GPT-2 di CPU.
@@ -55,7 +55,7 @@ Contoh respons **200 OK** untuk gambar `0059.jpg` dengan CNN-GPT-2 di CPU.
 Request yang sama bisa dikirim dari terminal.
 
 ```bash
-curl -F 'image=@dataset/images/tari_bali/0059.jpg' http://127.0.0.1:8000/caption
+curl -F 'image=@/path/ke/gambar.jpg' http://127.0.0.1:8000/caption
 ```
 
 ## Memilih checkpoint dan perangkat
