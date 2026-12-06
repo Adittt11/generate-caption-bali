@@ -11,3 +11,6 @@ __pycache__/
 **/hasil_baru/
 02_Scraping_Gambar/dataset/
 03_Generate_Caption/data/
+01_Training_Model/dataset/
+01_Training_Model/caption_core/data/
+04_API/dataset/

@@ -1,7 +1,7 @@
 # Tugas Image Captioning Budaya Bali
 
 - `Caption_Bali.ipynb` memuat kode praproses, arsitektur, prediksi, evaluasi, dan pelatihan.
-- `dataset/images/` dan `caption_core/data/splits_tari175/` memuat 757 gambar serta pembagian data. CSV pengecualian disertakan sebagai catatan audit.
+- Untuk menjalankan notebook, salin gambar dari dataset lokal ke `dataset/images/` dan berkas split lokal ke `caption_core/data/splits_tari175/`.
 - `caption_core/outputs/` memuat checkpoint akhir ketiga model, konfigurasi, riwayat training, serta metrik dan prediksi.
 - `laporan/` memuat [laporan final](laporan/Laporan_Image_Captioning_Budaya_Bali_Final.docx) dan versi revisi sebelumnya.
 - `requirements.txt` memuat dependensi Python.
