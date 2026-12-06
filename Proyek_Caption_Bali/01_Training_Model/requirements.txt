@@ -1,0 +1,7 @@
+jupyterlab
+Pillow>=10.0
+torch>=2.4
+torchvision>=0.19
+transformers>=4.40,<5
+sacrebleu>=2.4
+rouge-score>=0.1.2

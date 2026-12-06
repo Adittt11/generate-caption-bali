@@ -1,0 +1,13 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+!.env.example
+~$*.docx
+**/hasil_baru/
+02_Scraping_Gambar/dataset/
+03_Generate_Caption/data/

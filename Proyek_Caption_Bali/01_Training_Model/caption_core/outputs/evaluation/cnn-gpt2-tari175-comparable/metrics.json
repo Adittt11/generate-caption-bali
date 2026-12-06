@@ -1,0 +1,16 @@
+{
+  "model": "revisi/outputs/cnn-gpt2-tari175",
+  "backbone": "resnet50",
+  "decoder": "transformer",
+  "device": "cpu",
+  "test_images": 89,
+  "tokenizer_version": "unicode_words_v1",
+  "beam_size": 3,
+  "min_words": 0,
+  "decoding_options": {
+    "no_repeat_ngram_size": 2,
+    "trim_incomplete_ending": true
+  },
+  "BLEU_4": 14.505599579677957,
+  "ROUGE_L_f1": 0.37206076498817764
+}

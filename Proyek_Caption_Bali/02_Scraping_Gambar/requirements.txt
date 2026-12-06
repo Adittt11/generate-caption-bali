@@ -1,0 +1,3 @@
+jupyterlab
+requests
+Pillow>=10.0
