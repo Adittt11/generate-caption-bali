@@ -1,40 +1,13 @@
-# Secrets
-.env
-**/.env
-.env.*
-!**/.env.example
-
-# Local Python environments and caches
-.venv/
-venv/
-env/
+.DS_Store
+._*
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .ipynb_checkpoints/
-.DS_Store
-Thumbs.db
-
-# Downloaded image datasets and generated metadata/captions
-*.jpg
-*.jpeg
-*.png
-*.webp
-*.tif
-*.tiff
-**/metadata.csv
-**/*gemini*caption*.csv
-**/*qwen*caption*.csv
-
-# Local data, annotations, generated outputs, and trained model checkpoints
-/data/
-/outputs/
-/checkpoints/
-/dataset/images/*
-!/dataset/images/.gitkeep
-
-# Existing destination repository rules
-*.o
-*.ali
+.venv/
+.env
+.env.*
+!.env.example
+~$*.docx
+**/hasil_baru/
+02_Scraping_Gambar/dataset/
+03_Generate_Caption/data/
