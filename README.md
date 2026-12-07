@@ -8,7 +8,3 @@
 | [04_API](04_API/README.md) | FastAPI untuk prediksi CNN-LSTM atau CNN-GPT-2, checkpoint, dan panduan Postman. |
 
 Untuk mengumpulkan data baru, jalankan notebook scraping lalu notebook generate caption. Label Gemini merupakan draf yang ditinjau sebelum dipakai sebagai data latih. Notebook training menggunakan split eksperimen `tari175` yang sudah disertakan. API dapat langsung dijalankan dari checkpoint yang ada.
-
-Jalankan perintah dari folder masing-masing. Bila port 8000 sudah dipakai, gunakan `--port 8001` saat memulai Uvicorn dan sesuaikan URL Postman.
-
-Struktur sebelumnya tersedia di [arsip_struktur_lama](arsip_struktur_lama/).
