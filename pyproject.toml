@@ -1,0 +1,35 @@
+[project]
+name = "generate-caption-bali"
+version = "0.1.0"
+description = "Image captioning berbahasa Indonesia untuk gambar budaya Bali"
+requires-python = ">=3.12,<3.13"
+
+[dependency-groups]
+training = [
+    "jupyterlab",
+    "pillow>=10.0",
+    "rouge-score>=0.1.2",
+    "sacrebleu>=2.4",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "transformers>=4.40,<5",
+]
+scraping = [
+    "jupyterlab",
+    "pillow>=10.0",
+    "requests",
+]
+caption = [
+    "google-genai>=1.0",
+    "jupyterlab",
+    "pillow>=10.0",
+]
+api = [
+    "fastapi>=0.115",
+    "pillow>=10.0",
+    "python-multipart>=0.0.9",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "transformers>=4.40,<5",
+    "uvicorn[standard]>=0.30",
+]
